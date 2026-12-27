@@ -1,0 +1,98 @@
+
+/* GLOBAL */
+.stApp {
+    background-color: #F4F7FB;
+    color: #1E293B;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN CONTENT */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1400px;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background-color: #163B70;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.2);
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #163B70;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background-color: #2878D0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #163B70;
+    color: white;
+    border: none;
+}
+
+/* METRIC */
+div[data-testid="stMetric"] {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+}
+
+/* INPUT */
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
+/* CUSTOM CARD */
+.custom-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    color: #163B70;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.card-description {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #64748B;
+    font-size: 12px;
+    padding: 25px;
+}
+
+
+/* HIDE DEFAULT STREAMLIT SIDEBAR NAVIGATION */
+section[data-testid="stSidebar"] [data-testid="stSidebarNav"] {
+    display: none;
+}
+
